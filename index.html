@@ -1,0 +1,398 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Mahmoud Bedear - Freelancer and Data Science Enthusiast">
+
+    <title>Mahmoud Bedear | Freelancer & Data Science</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+
+            <a href="#home" class="logo">
+                <span data-i18n="site.firstName">Mahmoud</span>
+                <span class="logo-highlight" data-i18n="site.lastName">Bedear</span>
+            </a>
+
+            <nav class="navbar" id="navbar">
+                <a href="#home" data-i18n="nav.home">Home</a>
+                <a href="#about" data-i18n="nav.about">About</a>
+                <a href="#services" data-i18n="nav.services">Services</a>
+                <a href="#projects" data-i18n="nav.projects">Projects</a>
+                <a href="#contact" data-i18n="nav.contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+
+                <button class="icon-btn" id="languageBtn"
+                        aria-label="Change language">
+                    <span id="languageIcon">ع</span>
+                </button>
+
+                <button class="icon-btn theme-btn" id="themeBtn"
+                        aria-label="Change theme">
+                    <span id="themeIcon">☀</span>
+                </button>
+
+                <button class="menu-btn" id="menuBtn"
+                        aria-label="Open menu">
+                    ☰
+                </button>
+
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Home -->
+        <section class="hero section" id="home">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+
+                    <p class="welcome" data-i18n="hero.welcome">
+                        Welcome to my portfolio
+                    </p>
+
+                    <h1>
+                        <span data-i18n="hero.hello">Hello, I'm</span>
+                        <span class="highlight" data-i18n="site.fullName">
+                            Mahmoud Bedear
+                        </span>
+                    </h1>
+
+                    <h2 data-i18n="hero.title">
+                        Freelancer & Data Science Enthusiast
+                    </h2>
+
+                    <p data-i18n="hero.description">
+                        I am passionate about technology, programming,
+                        data analysis, and building useful digital solutions.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#projects" class="btn primary-btn"
+                           data-i18n="hero.projectsBtn">
+                            Explore My Work
+                        </a>
+
+                        <a href="#contact" class="btn secondary-btn"
+                           data-i18n="hero.contactBtn">
+                            Contact Me
+                        </a>
+
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+
+                    <div class="profile-circle">
+
+                        <img
+                            src="images/profile-en.png"
+                            alt="Mahmoud Bedear"
+                            class="profile-image profile-image-en"
+                        >
+
+                        <img
+                            src="images/profile-ar.png"
+                            alt="محمود بدير"
+                            class="profile-image profile-image-ar"
+                        >
+
+                    </div>
+
+                    <div class="floating-card card-one">Python</div>
+                    <div class="floating-card card-two">Data Science</div>
+                    <div class="floating-card card-three">Excel</div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="section about" id="about">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span data-i18n="about.subtitle">Get to know me</span>
+                    <h2 data-i18n="about.title">About Me</h2>
+                </div>
+
+                <div class="about-content">
+
+                    <div class="about-text">
+
+                        <h3 data-i18n="about.heading">
+                            Technology is my passion
+                        </h3>
+
+                        <p data-i18n="about.description">
+                            I am a freelancer and an aspiring Data Science
+                            enthusiast interested in programming, data
+                            analysis, and technology.
+                        </p>
+
+                        <p data-i18n="about.extra">
+                            I continuously develop my skills and work
+                            on practical projects to turn ideas into
+                            useful digital solutions.
+                        </p>
+
+                    </div>
+
+                    <div class="skills">
+
+                        <h3 data-i18n="about.skills">My Skills</h3>
+
+                        <div class="skill">
+                            <div class="skill-info">
+                                <span>Python</span>
+                                <span>Learning</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress python"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill">
+                            <div class="skill-info">
+                                <span>Excel</span>
+                                <span>Learning</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress excel"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill">
+                            <div class="skill-info">
+                                <span>HTML / CSS</span>
+                                <span>Learning</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress web"></div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section class="section services" id="services">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span data-i18n="services.subtitle">What I can do</span>
+                    <h2 data-i18n="services.title">My Services</h2>
+                </div>
+
+                <div class="cards-grid">
+
+                    <article class="info-card">
+                        <div class="card-icon">⌨</div>
+                        <h3 data-i18n="services.oneTitle">Data Entry</h3>
+                        <p data-i18n="services.oneDescription">
+                            Accurate data entry and organized information.
+                        </p>
+                    </article>
+
+                    <article class="info-card">
+                        <div class="card-icon">📊</div>
+                        <h3 data-i18n="services.twoTitle">Excel</h3>
+                        <p data-i18n="services.twoDescription">
+                            Spreadsheet organization and basic data analysis.
+                        </p>
+                    </article>
+
+                    <article class="info-card">
+                        <div class="card-icon">💻</div>
+                        <h3 data-i18n="services.threeTitle">
+                            Web Development
+                        </h3>
+                        <p data-i18n="services.threeDescription">
+                            Building simple and responsive websites.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="section projects" id="projects">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span data-i18n="projects.subtitle">My recent work</span>
+                    <h2 data-i18n="projects.title">My Projects</h2>
+                </div>
+
+                <div class="cards-grid">
+
+                    <article class="info-card project-card">
+                        <div class="project-number">01</div>
+                        <h3 data-i18n="projects.oneTitle">
+                            Personal Portfolio
+                        </h3>
+                        <p data-i18n="projects.oneDescription">
+                            A personal website showcasing my skills and work.
+                        </p>
+                        <span class="project-tag">
+                            HTML · CSS · JavaScript
+                        </span>
+                    </article>
+
+                    <article class="info-card project-card">
+                        <div class="project-number">02</div>
+                        <h3 data-i18n="projects.twoTitle">
+                            Data Analysis
+                        </h3>
+                        <p data-i18n="projects.twoDescription">
+                            Exploring datasets and extracting useful insights.
+                        </p>
+                        <span class="project-tag">Python · Excel</span>
+                    </article>
+
+                    <article class="info-card project-card">
+                        <div class="project-number">03</div>
+                        <h3 data-i18n="projects.threeTitle">
+                            Coming Soon
+                        </h3>
+                        <p data-i18n="projects.threeDescription">
+                            More projects will be added here.
+                        </p>
+                        <span class="project-tag">In Progress</span>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section contact" id="contact">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span data-i18n="contact.subtitle">
+                        Let's work together
+                    </span>
+
+                    <h2 data-i18n="contact.title">Contact Me</h2>
+                </div>
+
+                <div class="contact-content">
+
+                    <p data-i18n="contact.description">
+                        Have a project or an opportunity? Feel free to contact me.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <!-- Email -->
+                        <a
+                            href="mailto:mbedear25@gmail.com"
+                            class="btn primary-btn"
+                            data-i18n="contact.email">
+                            ✉ Email Me
+                        </a>
+
+                        <!-- WhatsApp -->
+                        <a
+                            href="https://wa.me/201132731621"
+                            class="btn secondary-btn"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            data-i18n="contact.whatsapp">
+                            WhatsApp
+                        </a>
+
+                        <!-- Facebook -->
+                        <a
+                            href="https://www.facebook.com/share/1GGgBkzsbj/"
+                            class="btn secondary-btn"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            data-i18n="contact.facebook">
+                            Facebook
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Chatbot -->
+    <div class="chatbot">
+
+        <button id="chatToggle" class="chat-toggle"
+                aria-label="Open chatbot">💬</button>
+
+        <div class="chat-window" id="chatWindow" hidden>
+
+            <div class="chat-header">
+                <h3 data-i18n="chat.title">AI Assistant</h3>
+                <button id="chatClose" aria-label="Close chatbot">×</button>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="bot-message" data-i18n="chat.welcome">
+                    Hello! How can I help you?
+                </div>
+            </div>
+
+            <form id="chatForm" class="chat-form">
+
+                <input
+                    type="text"
+                    id="chatInput"
+                    data-i18n-placeholder="chat.placeholder"
+                    placeholder="Type your message..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" aria-label="Send message">➤</button>
+
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>
+                © <span id="currentYear"></span>
+                <span data-i18n="site.fullName">Mahmoud Bedear</span>.
+                <span data-i18n="footer.rights">All rights reserved.</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/translations.js"></script>
+    <script src="js/chatbot-data.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>
